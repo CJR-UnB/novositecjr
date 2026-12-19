@@ -104,7 +104,7 @@ export default function Page() {
                 </button>
                 <button className="ml-6 hover:scale-110 transition-all duration-300">
                   <a
-                    href="https://wa.me/61920034064"
+                    href="https://wa.me/556181539581"
                     target="_blank"
                     className="flex items-center"
                   >
