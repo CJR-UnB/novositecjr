@@ -46,7 +46,7 @@ export default function Blog() {
       </button>
       {loading ? (
         <TailSpin
-          stroke="#27BD80"
+          stroke="#57a3ff"
           strokeWidth={2}
           className="self-center my-2"
         />

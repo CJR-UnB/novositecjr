@@ -29,13 +29,13 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        aquagreen: "#27BD80",
+        aquagreen: "#57a3ff",
         spaceblue: "#001830",
         offwhite: "#f2f2f2",
         navyblue: "#002F67",
         white: "#FEFEFE",
         black: "#000000",
-        green: "#38C28A",
+        green: "#3b8df2",
         mutedSpaceblue: "#4A5A6B",
       },
       fontFamily: { Roboto: ["Roboto", "sans-serif"] },

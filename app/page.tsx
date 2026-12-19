@@ -14,16 +14,23 @@ import QuemSomos from "./sections/quemSomos/quemSomos";
 import Servicos from "./sections/servicos/servicos";
 
 {
-  /* As cores principais que combinamos no figma já estão gravadas nos arquivos do projeto com os seguintes nomes:
-    aquagreen: "#27BD80",
+/* As cores principais que combinamos no figma já estão gravadas nos arquivos do projeto com os seguintes nomes:
+    aquagreen: "#27BD80", // alterado de #27BD80 para #57a3ff no tailwind.config.ts, componentes, loadings, ondas, icones e setas (nome da chave mantido)
     spaceblue: "#001830",
-    offwhite: "#D9D9D9",
-    mutedSpaceblue: "001830",
-    spaceblue: "#002F67",
-    white: "#FFFFFF",
-    black: "#000000",
-    green: "#73C04A",
-o link para o design do site no figma:
+    offwhite: "#D9D9D9", 
+    mutedSpaceblue: "001830", 
+    spaceblue: "#002F67", 
+    white: "#FFFFFF", 
+    black: "#000000", 
+    green: "#73C04A", // no tailwind.config.ts era #38C28A; alterado para #3b8df2 para hover do header, botao de orçamento, foco dos inputs (nome da chave mantido)
+
+    Outras cores alteradas na migração da paleta verde para azul (#57a3ff):
+    // #3fb17d -> #57a3ff (divisoria PageBreak abaixo dos títulos em SVGicons.tsx)
+    // #69CD99 -> #92c3ff (camada intermediaria das ondas em contador.tsx, SVGicons.tsx e public/wave.svg)
+    // #B5E8CB -> #c4dfff (camada mais clara das ondas em contador.tsx e SVGicons.tsx)
+    // public/background.png: degrade verde substituído pelo degrade azul ("#57a3ff") 
+
+o link para o design do site no figma: // layout original na paleta verde
 https://www.figma.com/file/hrDGvvGvbkOCQ3se3v4rM5/CJR?type=design&node-id=1004-176&mode=design&t=ODQEH1MjWQWgwdHr-0
 Se precisarem de ajuda com tailwind, vai aqui um cheatsheet para ajudar
 https://tailwindcomponents.com/cheatsheet/

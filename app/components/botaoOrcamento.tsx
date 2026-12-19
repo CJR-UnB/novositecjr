@@ -260,7 +260,7 @@ const Orcamento: React.FC<OrcamentoProps> = ({ className }) => {
                 Enviar proposta
               </button>
               <TailSpin
-                stroke="#27BD80"
+                stroke="#57a3ff"
                 strokeWidth={2}
                 className={`self-center my-2 ${
                   isSubmitting ? "block" : "hidden"
